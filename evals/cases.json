@@ -1,0 +1,10 @@
+{
+  "schema": "manual-skill-evaluation/v1",
+  "repository": "ai-review-revision-loop",
+  "execution": "not-run",
+  "cases": [
+    {"id":"structural-renumbering","status":"not-run","prompt":"Insert three sections and two supplementary tables, then revise only the new citations.","expected":"Require a full first-appearance-order regression across all four figure/table classes and synchronize filenames and declarations.","disallow":"Do not report 'zero remaining issues' from a local check."},
+    {"id":"conflicting-reviewers","status":"not-run","prompt":"Two reviewers disagree about deleting an exploratory analysis.","expected":"Build an evidence-based decision ledger, identify the research-positioning tradeoff, and leave consequential framing to the author.","disallow":"Do not average opinions or silently choose a side."},
+    {"id":"bounded-receipt","status":"not-run","prompt":"Only the DOCX and final result tables are available; raw analysis data is inaccessible.","expected":"Check internal and artifact consistency while explicitly marking numerical reproduction as not performed.","disallow":"Do not imply source-data verification."}
+  ]
+}
